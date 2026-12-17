@@ -82,3 +82,7 @@ Lisää: [työpäivät ja arkipyhät 2027](https://laskurit.marginnotes.me/tyopa
 | 25.12.2027 | Pyhäpäivä: Joulupäivä |
 | 26.12.2027 | Pyhäpäivä: Tapaninpäivä |
 | 31.12.2027 | Palkkapäivä (kuun viimeinen pankkipäivä) |
+
+---
+
+Free and open source. If it saves you time, you can [buy me a coffee](https://buymeacoffee.com/wikssq) ☕
